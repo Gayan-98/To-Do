@@ -1,4 +1,4 @@
-name: CI/CD for react Todo
+name: CI/CD for react Todo 
 
 on:
   push:
